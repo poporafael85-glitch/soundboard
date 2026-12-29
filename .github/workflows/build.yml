@@ -14,6 +14,7 @@ jobs:
           rm -rf mod/src
           unzip -o voice-soundboard-1.21.11.zip -d mod
           cd mod
+          sed -i 's/>=0.19.0/>=0.17.0/' src/main/resources/fabric.mod.json
           chmod +x gradlew
           ./gradlew build
       - uses: actions/upload-artifact@v4
